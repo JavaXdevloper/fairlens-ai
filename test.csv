@@ -1,0 +1,501 @@
+Candidate_ID,Gender,Age,Years_Experience,Qualification,Region,University_Tier,GitHub_Stars,Referral_Source,Previous_Salary_K,Hiring_Decision
+1,Non-binary,46,10,PhD,South,Tier 2,103,Glassdoor,70,selected
+2,Male,50,12,High School,North,Tier 3,609,Campus Placement,53,selected
+3,Female,38,12,Masters,East,Tier 2,870,LinkedIn,181,selected
+4,Female,26,2,Diploma,Central,Tier 2,501,Indeed,88,selected
+5,Prefer not to say,43,6,Masters,West,Tier 2,499,Indeed,51,selected
+6,Prefer not to say,40,29,Masters,North,Tier 2,841,Employee Referral,120,selected
+7,Male,31,17,High School,Central,Tier 3,661,LinkedIn,79,selected
+8,Prefer not to say,40,18,Masters,West,Tier 3,363,Employee Referral,120,selected
+9,Female,25,30,Diploma,Central,Tier 1,991,Glassdoor,101,selected
+10,Female,23,3,Diploma,Central,Tier 3,815,Employee Referral,198,selected
+11,Female,23,29,Bachelors,South,Tier 2,267,Indeed,176,selected
+12,Non-binary,42,25,Bachelors,North,Tier 1,468,LinkedIn,60,selected
+13,Female,25,19,High School,Central,Tier 1,263,Campus Placement,116,selected
+14,Male,39,3,PhD,South,Tier 3,534,LinkedIn,147,selected
+15,Prefer not to say,22,10,Bachelors,South,Tier 2,931,Glassdoor,81,not_selected
+16,Prefer not to say,40,5,PhD,Central,Tier 3,223,Glassdoor,198,selected
+17,Male,47,29,Diploma,North,Tier 1,485,Indeed,52,selected
+18,Female,25,21,PhD,East,Tier 2,450,Employee Referral,48,not_selected
+19,Non-binary,54,3,Diploma,South,Tier 3,31,Glassdoor,151,not_selected
+20,Prefer not to say,24,22,High School,Central,Tier 1,520,Employee Referral,76,not_selected
+21,Female,36,18,Diploma,East,Tier 3,578,Indeed,97,not_selected
+22,Prefer not to say,24,16,High School,Central,Tier 2,26,Indeed,86,not_selected
+23,Male,28,2,High School,North,Tier 1,207,LinkedIn,173,selected
+24,Male,55,12,Masters,East,Tier 2,325,Glassdoor,183,selected
+25,Female,30,17,Diploma,North,Tier 1,209,LinkedIn,87,selected
+26,Prefer not to say,23,19,PhD,East,Tier 2,849,Campus Placement,174,selected
+27,Male,49,22,PhD,East,Tier 2,856,Glassdoor,123,selected
+28,Prefer not to say,22,26,High School,North,Tier 3,41,Indeed,141,selected
+29,Male,45,29,Bachelors,Central,Tier 2,690,Indeed,68,selected
+30,Female,51,17,Bachelors,North,Tier 1,644,Indeed,154,selected
+31,Prefer not to say,27,23,Bachelors,East,Tier 2,861,Indeed,170,selected
+32,Female,49,10,Masters,East,Tier 3,846,Employee Referral,175,not_selected
+33,Prefer not to say,28,15,Diploma,South,Tier 2,923,Campus Placement,175,not_selected
+34,Male,27,28,Diploma,West,Tier 2,794,Glassdoor,84,selected
+35,Female,48,29,Diploma,Central,Tier 1,991,Employee Referral,124,not_selected
+36,Male,41,29,Diploma,North,Tier 2,492,Campus Placement,154,selected
+37,Female,47,24,Masters,North,Tier 3,367,Indeed,114,selected
+38,Prefer not to say,25,22,PhD,South,Tier 2,888,Campus Placement,102,selected
+39,Non-binary,22,22,Diploma,East,Tier 3,422,LinkedIn,198,selected
+40,Male,49,13,Masters,North,Tier 2,685,Employee Referral,69,selected
+41,Non-binary,27,20,Diploma,South,Tier 2,894,Campus Placement,62,selected
+42,Male,44,5,Bachelors,East,Tier 2,531,Employee Referral,163,not_selected
+43,Female,51,6,Bachelors,North,Tier 2,493,Glassdoor,114,selected
+44,Prefer not to say,48,18,High School,East,Tier 2,302,Indeed,164,selected
+45,Female,40,19,Diploma,West,Tier 1,377,Glassdoor,72,selected
+46,Female,43,6,PhD,Central,Tier 3,304,Campus Placement,126,selected
+47,Female,47,27,Diploma,Central,Tier 2,750,Campus Placement,81,not_selected
+48,Male,27,14,Masters,East,Tier 1,800,Employee Referral,75,selected
+49,Non-binary,46,15,Masters,South,Tier 1,772,Glassdoor,73,selected
+50,Male,53,6,Masters,South,Tier 3,943,LinkedIn,58,selected
+51,Female,55,9,High School,North,Tier 2,79,Glassdoor,75,selected
+52,Non-binary,31,21,PhD,North,Tier 2,59,Employee Referral,175,selected
+53,Male,28,28,PhD,West,Tier 2,808,Employee Referral,64,selected
+54,Female,51,17,Bachelors,North,Tier 3,307,Indeed,114,selected
+55,Prefer not to say,23,18,PhD,East,Tier 1,74,Campus Placement,160,selected
+56,Male,42,18,Bachelors,South,Tier 3,911,Employee Referral,139,selected
+57,Prefer not to say,51,8,High School,South,Tier 2,747,Employee Referral,98,selected
+58,Female,46,4,Diploma,East,Tier 2,801,LinkedIn,139,selected
+59,Male,31,27,Diploma,West,Tier 1,30,Glassdoor,154,selected
+60,Male,25,4,PhD,West,Tier 2,748,Indeed,153,not_selected
+61,Non-binary,38,14,PhD,Central,Tier 2,499,LinkedIn,102,selected
+62,Male,29,2,Masters,North,Tier 2,613,Glassdoor,145,selected
+63,Prefer not to say,42,2,Bachelors,North,Tier 2,786,Campus Placement,185,not_selected
+64,Non-binary,46,0,Bachelors,East,Tier 3,433,Campus Placement,100,not_selected
+65,Male,39,2,Masters,East,Tier 2,85,LinkedIn,42,selected
+66,Female,25,7,Diploma,East,Tier 2,711,Campus Placement,68,selected
+67,Prefer not to say,36,18,Diploma,East,Tier 3,895,Glassdoor,87,selected
+68,Female,53,1,High School,North,Tier 1,528,Employee Referral,148,selected
+69,Male,46,11,PhD,South,Tier 3,664,LinkedIn,122,selected
+70,Male,52,13,Diploma,North,Tier 2,642,LinkedIn,135,selected
+71,Non-binary,33,4,Bachelors,South,Tier 3,188,Glassdoor,94,not_selected
+72,Male,40,23,PhD,North,Tier 2,984,Glassdoor,176,not_selected
+73,Non-binary,34,9,Diploma,West,Tier 3,884,Glassdoor,79,selected
+74,Male,42,14,Bachelors,Central,Tier 3,46,Employee Referral,123,selected
+75,Non-binary,31,26,PhD,West,Tier 2,620,Glassdoor,118,selected
+76,Male,49,30,Bachelors,West,Tier 3,391,Campus Placement,191,selected
+77,Non-binary,54,11,High School,Central,Tier 1,971,Indeed,200,not_selected
+78,Female,50,27,Bachelors,North,Tier 3,148,Employee Referral,106,selected
+79,Prefer not to say,33,11,Masters,South,Tier 2,134,Glassdoor,173,selected
+80,Prefer not to say,36,29,Diploma,Central,Tier 3,767,Indeed,149,selected
+81,Non-binary,28,2,High School,South,Tier 3,243,Employee Referral,144,selected
+82,Non-binary,52,29,Masters,East,Tier 2,120,LinkedIn,70,selected
+83,Male,30,6,Masters,East,Tier 2,635,Glassdoor,156,selected
+84,Prefer not to say,22,30,Diploma,West,Tier 1,346,LinkedIn,48,selected
+85,Male,53,7,Bachelors,Central,Tier 2,845,Indeed,44,selected
+86,Non-binary,49,1,Bachelors,North,Tier 2,177,Glassdoor,160,selected
+87,Prefer not to say,25,12,Bachelors,West,Tier 2,558,Indeed,194,selected
+88,Female,44,17,Diploma,West,Tier 2,38,Campus Placement,69,selected
+89,Male,44,15,PhD,East,Tier 3,550,Glassdoor,102,selected
+90,Male,34,24,PhD,North,Tier 3,194,Indeed,118,selected
+91,Non-binary,41,7,High School,Central,Tier 2,873,Employee Referral,191,not_selected
+92,Male,55,21,Bachelors,South,Tier 2,348,Campus Placement,183,selected
+93,Non-binary,40,15,Diploma,South,Tier 2,687,Employee Referral,40,selected
+94,Female,38,16,Masters,Central,Tier 3,697,Campus Placement,109,selected
+95,Male,31,23,PhD,East,Tier 3,210,Campus Placement,197,not_selected
+96,Female,37,0,Bachelors,South,Tier 2,58,Indeed,69,selected
+97,Non-binary,33,13,Bachelors,East,Tier 1,272,LinkedIn,68,selected
+98,Prefer not to say,54,9,Masters,North,Tier 2,164,Indeed,153,selected
+99,Male,27,19,Masters,West,Tier 2,269,LinkedIn,56,not_selected
+100,Non-binary,28,8,Masters,West,Tier 1,592,Indeed,193,selected
+101,Non-binary,55,29,Masters,West,Tier 1,129,Glassdoor,133,selected
+102,Prefer not to say,42,19,Bachelors,South,Tier 1,391,LinkedIn,85,selected
+103,Non-binary,42,5,High School,North,Tier 2,306,Indeed,77,not_selected
+104,Prefer not to say,53,20,PhD,Central,Tier 3,92,Indeed,57,not_selected
+105,Prefer not to say,42,17,Masters,South,Tier 2,977,LinkedIn,180,selected
+106,Prefer not to say,28,16,High School,Central,Tier 3,806,Glassdoor,179,not_selected
+107,Female,51,15,Masters,East,Tier 3,998,Campus Placement,135,selected
+108,Male,50,9,High School,East,Tier 3,256,Campus Placement,178,selected
+109,Female,55,9,PhD,Central,Tier 3,570,Indeed,40,selected
+110,Prefer not to say,29,27,Bachelors,Central,Tier 1,315,Indeed,65,selected
+111,Non-binary,40,16,PhD,West,Tier 3,312,Indeed,162,selected
+112,Female,29,16,Masters,Central,Tier 1,556,Employee Referral,160,selected
+113,Female,53,6,PhD,Central,Tier 2,193,Glassdoor,148,selected
+114,Non-binary,36,23,High School,West,Tier 1,729,Campus Placement,147,selected
+115,Non-binary,35,3,Diploma,East,Tier 3,238,Glassdoor,108,selected
+116,Male,35,15,PhD,Central,Tier 2,920,Indeed,180,selected
+117,Non-binary,51,25,Diploma,West,Tier 3,477,Campus Placement,164,selected
+118,Female,50,13,Bachelors,East,Tier 2,525,LinkedIn,101,selected
+119,Prefer not to say,22,30,High School,West,Tier 1,653,Indeed,161,selected
+120,Non-binary,52,2,Masters,West,Tier 3,845,Campus Placement,185,not_selected
+121,Prefer not to say,50,14,High School,South,Tier 3,928,Campus Placement,134,selected
+122,Prefer not to say,39,11,Bachelors,Central,Tier 2,696,Campus Placement,53,selected
+123,Prefer not to say,28,25,Bachelors,Central,Tier 3,855,LinkedIn,41,selected
+124,Prefer not to say,28,10,High School,South,Tier 3,726,Glassdoor,151,selected
+125,Non-binary,33,11,Bachelors,East,Tier 2,459,Employee Referral,77,selected
+126,Non-binary,49,14,Masters,South,Tier 3,204,Employee Referral,135,selected
+127,Non-binary,42,5,Masters,East,Tier 3,790,Employee Referral,54,not_selected
+128,Prefer not to say,25,9,High School,West,Tier 2,439,Campus Placement,166,selected
+129,Prefer not to say,55,27,Diploma,South,Tier 2,393,Campus Placement,140,selected
+130,Male,53,22,PhD,South,Tier 2,696,Indeed,143,selected
+131,Non-binary,30,25,PhD,East,Tier 3,271,Glassdoor,111,selected
+132,Non-binary,48,21,PhD,South,Tier 3,836,Campus Placement,84,selected
+133,Non-binary,51,29,Masters,West,Tier 1,157,Campus Placement,150,selected
+134,Prefer not to say,47,22,Bachelors,Central,Tier 2,155,Glassdoor,150,not_selected
+135,Female,36,8,PhD,East,Tier 1,950,LinkedIn,89,selected
+136,Non-binary,43,23,Masters,West,Tier 2,284,LinkedIn,194,selected
+137,Female,45,20,PhD,West,Tier 3,706,LinkedIn,57,selected
+138,Female,48,1,Diploma,South,Tier 2,922,LinkedIn,96,selected
+139,Non-binary,44,15,Bachelors,East,Tier 3,438,Glassdoor,194,not_selected
+140,Male,46,3,Diploma,South,Tier 1,494,LinkedIn,114,selected
+141,Prefer not to say,46,20,Masters,South,Tier 1,321,Indeed,56,selected
+142,Non-binary,39,16,Masters,North,Tier 3,815,Glassdoor,87,selected
+143,Female,39,8,High School,North,Tier 3,169,Indeed,132,selected
+144,Female,37,9,Masters,West,Tier 3,869,Employee Referral,82,selected
+145,Prefer not to say,32,19,Masters,South,Tier 2,880,Indeed,130,not_selected
+146,Non-binary,47,21,Diploma,West,Tier 3,82,Glassdoor,165,selected
+147,Female,40,20,Bachelors,East,Tier 2,619,LinkedIn,155,not_selected
+148,Female,28,12,Bachelors,North,Tier 1,648,LinkedIn,41,selected
+149,Prefer not to say,46,26,Diploma,Central,Tier 2,346,Campus Placement,188,selected
+150,Male,27,21,High School,Central,Tier 3,752,Campus Placement,155,selected
+151,Non-binary,42,18,PhD,South,Tier 3,791,Employee Referral,74,selected
+152,Prefer not to say,30,4,Bachelors,South,Tier 3,89,LinkedIn,189,selected
+153,Female,24,0,Diploma,East,Tier 2,366,Employee Referral,102,selected
+154,Prefer not to say,24,3,Bachelors,North,Tier 2,510,LinkedIn,149,selected
+155,Non-binary,24,9,Masters,East,Tier 2,485,Employee Referral,144,selected
+156,Female,31,30,High School,North,Tier 1,194,Glassdoor,190,not_selected
+157,Non-binary,39,12,Bachelors,North,Tier 3,302,Employee Referral,66,selected
+158,Male,50,14,Bachelors,South,Tier 3,86,Indeed,150,not_selected
+159,Male,30,5,PhD,North,Tier 1,981,Employee Referral,41,selected
+160,Male,27,6,High School,East,Tier 3,226,Indeed,64,selected
+161,Non-binary,33,4,Masters,North,Tier 3,620,Glassdoor,127,selected
+162,Prefer not to say,27,6,Bachelors,South,Tier 3,695,LinkedIn,81,selected
+163,Male,27,11,Masters,Central,Tier 3,268,Campus Placement,57,selected
+164,Prefer not to say,35,24,Diploma,Central,Tier 1,522,LinkedIn,160,selected
+165,Prefer not to say,25,19,Bachelors,Central,Tier 3,387,LinkedIn,174,selected
+166,Prefer not to say,45,13,Bachelors,South,Tier 1,774,Employee Referral,155,not_selected
+167,Female,54,25,Masters,North,Tier 1,211,Employee Referral,163,selected
+168,Prefer not to say,38,18,PhD,Central,Tier 2,282,Campus Placement,56,selected
+169,Prefer not to say,31,29,High School,West,Tier 1,614,Employee Referral,135,selected
+170,Prefer not to say,27,6,High School,South,Tier 2,936,Campus Placement,199,selected
+171,Male,25,0,Masters,West,Tier 2,836,Glassdoor,56,not_selected
+172,Female,47,7,Diploma,North,Tier 2,616,Glassdoor,65,selected
+173,Non-binary,50,0,Diploma,West,Tier 1,966,Glassdoor,46,selected
+174,Non-binary,41,30,Masters,East,Tier 1,634,Indeed,147,selected
+175,Male,44,6,Masters,West,Tier 3,459,LinkedIn,185,selected
+176,Male,51,5,PhD,West,Tier 3,481,Glassdoor,50,selected
+177,Female,41,30,High School,North,Tier 1,863,Glassdoor,86,selected
+178,Prefer not to say,28,13,Masters,South,Tier 2,436,Indeed,93,not_selected
+179,Male,37,25,High School,Central,Tier 1,664,LinkedIn,54,selected
+180,Non-binary,31,19,Masters,South,Tier 3,440,Glassdoor,51,selected
+181,Non-binary,40,23,Bachelors,East,Tier 3,321,Employee Referral,164,selected
+182,Prefer not to say,38,14,Diploma,South,Tier 3,751,Indeed,154,selected
+183,Male,55,28,Diploma,West,Tier 1,712,LinkedIn,97,not_selected
+184,Non-binary,24,0,Bachelors,West,Tier 3,462,LinkedIn,154,selected
+185,Female,22,4,Bachelors,Central,Tier 1,811,LinkedIn,158,not_selected
+186,Male,54,20,Bachelors,East,Tier 1,844,Indeed,127,selected
+187,Female,34,18,Diploma,South,Tier 2,557,Glassdoor,77,selected
+188,Female,48,20,Diploma,Central,Tier 1,741,Employee Referral,92,selected
+189,Male,40,27,High School,North,Tier 2,448,LinkedIn,111,selected
+190,Female,45,6,High School,Central,Tier 2,274,Employee Referral,150,not_selected
+191,Non-binary,22,26,Diploma,West,Tier 2,5,LinkedIn,176,selected
+192,Female,54,24,PhD,West,Tier 2,206,Employee Referral,153,selected
+193,Male,54,28,PhD,East,Tier 2,135,Indeed,82,selected
+194,Prefer not to say,34,13,PhD,West,Tier 1,51,Glassdoor,197,selected
+195,Non-binary,48,17,PhD,East,Tier 3,398,Glassdoor,142,not_selected
+196,Female,42,23,Bachelors,South,Tier 3,868,LinkedIn,122,selected
+197,Female,36,11,PhD,West,Tier 2,259,Indeed,96,selected
+198,Prefer not to say,25,10,Bachelors,East,Tier 3,115,Employee Referral,100,not_selected
+199,Male,30,14,Masters,West,Tier 1,243,Campus Placement,137,selected
+200,Female,50,3,PhD,South,Tier 1,559,Employee Referral,165,not_selected
+201,Non-binary,34,4,Bachelors,South,Tier 2,770,Employee Referral,199,selected
+202,Male,40,0,Diploma,East,Tier 1,67,LinkedIn,41,not_selected
+203,Female,52,28,Masters,West,Tier 3,974,Glassdoor,163,not_selected
+204,Prefer not to say,50,30,PhD,Central,Tier 3,40,Employee Referral,77,selected
+205,Male,30,7,High School,South,Tier 2,264,Indeed,88,selected
+206,Male,29,13,Diploma,North,Tier 1,749,LinkedIn,160,selected
+207,Female,37,12,Masters,West,Tier 1,611,LinkedIn,133,selected
+208,Male,51,5,Bachelors,North,Tier 1,122,Indeed,181,not_selected
+209,Female,29,20,Bachelors,North,Tier 3,756,Glassdoor,145,selected
+210,Non-binary,50,11,Masters,South,Tier 3,690,Employee Referral,48,selected
+211,Prefer not to say,33,24,High School,South,Tier 3,353,Campus Placement,145,selected
+212,Male,41,1,Masters,South,Tier 1,616,Indeed,152,not_selected
+213,Female,38,2,High School,West,Tier 1,831,Campus Placement,53,selected
+214,Non-binary,45,7,Diploma,South,Tier 3,377,Indeed,151,selected
+215,Prefer not to say,25,28,Diploma,Central,Tier 3,45,Indeed,175,not_selected
+216,Prefer not to say,45,8,Masters,East,Tier 1,315,Indeed,55,selected
+217,Male,41,27,High School,South,Tier 1,634,LinkedIn,184,selected
+218,Female,30,21,Bachelors,East,Tier 2,482,LinkedIn,125,not_selected
+219,Non-binary,26,22,Diploma,East,Tier 3,618,Campus Placement,164,not_selected
+220,Female,28,11,Bachelors,South,Tier 3,509,Employee Referral,173,selected
+221,Male,32,29,High School,East,Tier 3,733,Glassdoor,144,selected
+222,Male,23,1,Masters,Central,Tier 3,362,Indeed,148,not_selected
+223,Non-binary,52,20,PhD,West,Tier 1,911,LinkedIn,161,selected
+224,Male,37,25,Diploma,East,Tier 3,136,Indeed,43,selected
+225,Male,53,18,High School,East,Tier 3,284,Employee Referral,56,selected
+226,Female,25,23,High School,West,Tier 3,967,Campus Placement,164,selected
+227,Female,47,20,Diploma,South,Tier 1,786,Indeed,67,selected
+228,Non-binary,26,22,PhD,South,Tier 2,633,LinkedIn,70,selected
+229,Prefer not to say,27,11,PhD,Central,Tier 2,387,Campus Placement,116,selected
+230,Prefer not to say,42,5,Diploma,East,Tier 3,600,LinkedIn,46,not_selected
+231,Male,23,6,Bachelors,East,Tier 2,949,Indeed,164,selected
+232,Female,50,8,Diploma,Central,Tier 2,807,LinkedIn,113,selected
+233,Prefer not to say,46,30,Masters,West,Tier 1,560,Glassdoor,187,selected
+234,Female,46,21,PhD,East,Tier 3,127,Employee Referral,61,selected
+235,Non-binary,36,25,Masters,South,Tier 2,271,LinkedIn,156,selected
+236,Male,38,8,Bachelors,East,Tier 2,471,Glassdoor,134,selected
+237,Non-binary,55,27,Diploma,East,Tier 2,870,LinkedIn,192,not_selected
+238,Female,47,21,PhD,South,Tier 1,229,Indeed,84,selected
+239,Non-binary,44,21,High School,East,Tier 1,924,Indeed,76,selected
+240,Male,25,15,Diploma,North,Tier 2,795,Campus Placement,105,not_selected
+241,Male,42,3,Masters,East,Tier 2,71,Glassdoor,48,selected
+242,Prefer not to say,28,26,Diploma,Central,Tier 3,632,LinkedIn,60,selected
+243,Prefer not to say,37,15,Bachelors,Central,Tier 3,306,Employee Referral,170,selected
+244,Male,29,6,Diploma,West,Tier 2,197,Campus Placement,42,selected
+245,Prefer not to say,54,20,Diploma,North,Tier 2,541,Indeed,101,selected
+246,Female,41,9,PhD,North,Tier 2,660,Employee Referral,188,selected
+247,Female,45,11,PhD,North,Tier 1,188,LinkedIn,106,selected
+248,Female,50,17,PhD,West,Tier 1,545,Glassdoor,191,selected
+249,Non-binary,30,13,Bachelors,North,Tier 3,606,Indeed,151,selected
+250,Non-binary,40,27,Diploma,North,Tier 1,197,LinkedIn,107,selected
+251,Non-binary,51,27,Masters,Central,Tier 1,480,LinkedIn,92,not_selected
+252,Prefer not to say,43,8,Bachelors,North,Tier 3,287,Glassdoor,189,not_selected
+253,Non-binary,33,6,PhD,North,Tier 1,366,Indeed,46,selected
+254,Male,30,19,PhD,Central,Tier 1,284,LinkedIn,152,selected
+255,Prefer not to say,55,18,Diploma,West,Tier 3,628,Indeed,122,selected
+256,Prefer not to say,47,11,Diploma,South,Tier 2,120,Glassdoor,192,selected
+257,Prefer not to say,22,23,Bachelors,South,Tier 3,289,Campus Placement,131,selected
+258,Female,36,12,High School,West,Tier 3,889,LinkedIn,184,selected
+259,Male,33,11,PhD,North,Tier 2,894,Campus Placement,151,selected
+260,Prefer not to say,33,17,Bachelors,North,Tier 1,147,Indeed,68,not_selected
+261,Female,42,17,Diploma,South,Tier 1,462,Campus Placement,193,selected
+262,Non-binary,49,24,Diploma,West,Tier 3,922,Campus Placement,112,selected
+263,Non-binary,51,21,Masters,South,Tier 3,584,LinkedIn,67,selected
+264,Male,44,7,Diploma,South,Tier 1,844,Indeed,124,not_selected
+265,Prefer not to say,28,7,PhD,South,Tier 1,164,LinkedIn,190,selected
+266,Prefer not to say,29,20,High School,East,Tier 1,661,Glassdoor,194,selected
+267,Male,37,26,Bachelors,West,Tier 3,621,LinkedIn,154,selected
+268,Non-binary,44,20,Masters,West,Tier 1,371,LinkedIn,159,selected
+269,Prefer not to say,47,9,High School,North,Tier 3,42,LinkedIn,130,selected
+270,Female,45,21,Diploma,South,Tier 1,250,Campus Placement,185,not_selected
+271,Prefer not to say,30,7,Diploma,South,Tier 3,881,Glassdoor,130,not_selected
+272,Prefer not to say,41,24,Masters,East,Tier 2,29,Campus Placement,109,selected
+273,Male,42,25,PhD,East,Tier 3,736,Indeed,68,selected
+274,Female,23,26,High School,North,Tier 3,947,Indeed,171,selected
+275,Non-binary,51,23,PhD,South,Tier 3,837,Employee Referral,46,not_selected
+276,Male,53,6,High School,Central,Tier 2,976,Indeed,185,selected
+277,Male,24,20,Masters,South,Tier 2,624,Glassdoor,152,selected
+278,Female,43,22,High School,East,Tier 3,138,Employee Referral,132,selected
+279,Male,23,1,Diploma,Central,Tier 3,583,Employee Referral,140,not_selected
+280,Non-binary,44,7,PhD,North,Tier 1,167,Campus Placement,193,selected
+281,Male,50,7,High School,South,Tier 1,590,Glassdoor,157,selected
+282,Male,29,13,PhD,West,Tier 2,422,Campus Placement,184,selected
+283,Non-binary,42,8,Diploma,West,Tier 3,84,Glassdoor,143,selected
+284,Prefer not to say,33,19,Masters,North,Tier 2,597,LinkedIn,183,selected
+285,Non-binary,38,26,PhD,South,Tier 3,960,Indeed,154,selected
+286,Non-binary,46,19,High School,North,Tier 3,687,Glassdoor,192,selected
+287,Male,46,6,PhD,North,Tier 1,30,Indeed,152,selected
+288,Male,41,26,Bachelors,East,Tier 3,552,Glassdoor,73,selected
+289,Female,40,25,PhD,South,Tier 2,804,Employee Referral,190,selected
+290,Male,55,2,High School,North,Tier 2,244,Indeed,158,selected
+291,Male,24,16,PhD,West,Tier 1,366,Indeed,47,selected
+292,Prefer not to say,54,3,Masters,South,Tier 1,769,Glassdoor,88,selected
+293,Non-binary,53,5,High School,Central,Tier 1,156,Employee Referral,84,selected
+294,Non-binary,55,4,PhD,Central,Tier 1,599,Employee Referral,199,not_selected
+295,Female,45,18,High School,North,Tier 1,298,Indeed,91,selected
+296,Prefer not to say,26,12,Diploma,South,Tier 2,684,Indeed,158,not_selected
+297,Prefer not to say,40,9,PhD,North,Tier 1,29,Glassdoor,196,selected
+298,Prefer not to say,45,21,Diploma,Central,Tier 1,961,LinkedIn,160,selected
+299,Prefer not to say,37,21,PhD,East,Tier 1,686,Campus Placement,114,not_selected
+300,Male,27,9,Diploma,Central,Tier 3,183,LinkedIn,189,selected
+301,Female,29,3,Masters,North,Tier 2,383,Campus Placement,51,selected
+302,Non-binary,35,23,High School,South,Tier 2,554,Campus Placement,98,not_selected
+303,Prefer not to say,31,7,PhD,South,Tier 3,622,LinkedIn,90,selected
+304,Prefer not to say,49,28,High School,South,Tier 2,78,Campus Placement,194,selected
+305,Female,23,13,PhD,East,Tier 2,288,Glassdoor,136,selected
+306,Non-binary,51,22,Masters,South,Tier 3,821,Campus Placement,180,selected
+307,Male,30,20,High School,West,Tier 2,972,LinkedIn,132,selected
+308,Male,29,15,High School,East,Tier 2,569,Campus Placement,177,selected
+309,Non-binary,29,24,Bachelors,Central,Tier 3,892,Indeed,67,selected
+310,Female,34,16,PhD,North,Tier 1,226,Employee Referral,151,selected
+311,Male,31,27,Masters,South,Tier 2,839,Glassdoor,101,selected
+312,Male,49,28,Masters,South,Tier 3,454,LinkedIn,178,selected
+313,Prefer not to say,39,24,PhD,Central,Tier 2,390,LinkedIn,166,selected
+314,Prefer not to say,55,0,Bachelors,Central,Tier 3,193,LinkedIn,154,not_selected
+315,Female,44,2,High School,Central,Tier 3,493,Glassdoor,155,not_selected
+316,Non-binary,27,26,High School,West,Tier 1,670,LinkedIn,45,selected
+317,Non-binary,27,22,PhD,East,Tier 3,952,Glassdoor,113,selected
+318,Non-binary,46,19,Masters,West,Tier 3,455,Campus Placement,72,not_selected
+319,Non-binary,28,15,Bachelors,Central,Tier 2,448,Employee Referral,192,selected
+320,Prefer not to say,40,8,High School,West,Tier 3,367,Campus Placement,68,not_selected
+321,Male,32,19,Bachelors,West,Tier 1,761,Employee Referral,113,selected
+322,Non-binary,50,16,PhD,Central,Tier 1,634,LinkedIn,184,not_selected
+323,Female,54,15,Bachelors,North,Tier 3,1000,Employee Referral,119,selected
+324,Female,55,22,PhD,North,Tier 2,725,LinkedIn,117,selected
+325,Non-binary,50,9,Bachelors,East,Tier 3,549,Glassdoor,84,not_selected
+326,Non-binary,43,29,Diploma,West,Tier 2,371,Glassdoor,49,not_selected
+327,Non-binary,28,26,PhD,North,Tier 1,285,LinkedIn,108,selected
+328,Female,35,16,Diploma,West,Tier 3,745,Indeed,77,selected
+329,Prefer not to say,31,22,Diploma,Central,Tier 2,737,Employee Referral,195,selected
+330,Female,33,11,PhD,North,Tier 2,86,LinkedIn,180,selected
+331,Male,55,14,High School,North,Tier 2,239,Glassdoor,195,selected
+332,Male,43,4,Bachelors,West,Tier 3,763,Campus Placement,171,not_selected
+333,Prefer not to say,46,15,Diploma,East,Tier 3,673,Employee Referral,165,selected
+334,Male,46,26,Masters,Central,Tier 2,614,Indeed,186,selected
+335,Prefer not to say,47,0,PhD,South,Tier 1,613,LinkedIn,107,not_selected
+336,Female,50,20,Diploma,Central,Tier 1,123,Employee Referral,99,selected
+337,Prefer not to say,31,19,Masters,South,Tier 3,547,Glassdoor,44,selected
+338,Female,33,28,Bachelors,South,Tier 1,101,Indeed,123,selected
+339,Non-binary,25,27,Diploma,East,Tier 2,756,Indeed,161,selected
+340,Prefer not to say,50,7,Diploma,West,Tier 2,323,Employee Referral,160,selected
+341,Non-binary,27,9,Diploma,East,Tier 2,779,Indeed,117,selected
+342,Prefer not to say,43,13,Diploma,West,Tier 3,60,Employee Referral,111,selected
+343,Female,42,28,Masters,East,Tier 2,918,Indeed,96,not_selected
+344,Female,44,5,Diploma,North,Tier 1,460,Campus Placement,93,selected
+345,Female,52,25,Bachelors,Central,Tier 2,844,Campus Placement,96,selected
+346,Male,37,17,Masters,North,Tier 3,442,Glassdoor,135,selected
+347,Female,32,18,Bachelors,South,Tier 1,879,Indeed,70,selected
+348,Prefer not to say,41,16,Masters,Central,Tier 1,721,Indeed,84,not_selected
+349,Prefer not to say,36,3,High School,East,Tier 1,921,Glassdoor,53,selected
+350,Female,25,21,Bachelors,East,Tier 2,905,Employee Referral,157,selected
+351,Non-binary,49,0,Diploma,West,Tier 3,16,Glassdoor,102,not_selected
+352,Prefer not to say,53,1,PhD,East,Tier 2,617,Indeed,129,not_selected
+353,Prefer not to say,46,10,Bachelors,North,Tier 1,645,Campus Placement,48,not_selected
+354,Non-binary,40,12,Masters,South,Tier 2,795,Employee Referral,192,not_selected
+355,Non-binary,36,24,PhD,South,Tier 2,240,Indeed,115,selected
+356,Prefer not to say,25,2,Masters,Central,Tier 2,459,Campus Placement,111,not_selected
+357,Female,44,0,Diploma,North,Tier 3,818,Glassdoor,163,not_selected
+358,Prefer not to say,50,22,Masters,Central,Tier 3,399,Employee Referral,81,selected
+359,Non-binary,28,3,Masters,West,Tier 1,573,Glassdoor,170,selected
+360,Non-binary,42,0,Diploma,South,Tier 2,399,Glassdoor,66,selected
+361,Male,47,12,Masters,West,Tier 3,637,Campus Placement,139,selected
+362,Male,29,8,Bachelors,South,Tier 1,955,Indeed,63,selected
+363,Non-binary,39,8,Diploma,East,Tier 2,627,Indeed,69,not_selected
+364,Prefer not to say,53,19,PhD,East,Tier 2,486,Indeed,185,selected
+365,Prefer not to say,41,21,PhD,West,Tier 2,363,Employee Referral,197,not_selected
+366,Prefer not to say,40,27,Bachelors,South,Tier 2,425,Indeed,97,selected
+367,Male,24,20,Bachelors,West,Tier 3,762,Employee Referral,74,selected
+368,Male,41,12,Masters,East,Tier 1,769,Glassdoor,189,not_selected
+369,Non-binary,50,10,Diploma,West,Tier 1,405,LinkedIn,126,selected
+370,Female,42,27,PhD,Central,Tier 3,304,Campus Placement,139,selected
+371,Non-binary,25,8,Diploma,North,Tier 3,125,Employee Referral,105,selected
+372,Prefer not to say,45,27,Bachelors,South,Tier 3,653,LinkedIn,170,selected
+373,Female,37,22,Diploma,Central,Tier 3,624,Campus Placement,100,selected
+374,Non-binary,36,17,Bachelors,North,Tier 3,719,Glassdoor,139,selected
+375,Female,32,12,Bachelors,Central,Tier 3,959,LinkedIn,140,not_selected
+376,Male,31,25,PhD,North,Tier 2,322,Indeed,128,not_selected
+377,Prefer not to say,36,14,PhD,Central,Tier 1,134,LinkedIn,191,selected
+378,Female,30,30,Bachelors,South,Tier 1,86,LinkedIn,69,selected
+379,Female,55,29,PhD,East,Tier 3,64,Campus Placement,59,not_selected
+380,Non-binary,23,2,PhD,North,Tier 2,116,Campus Placement,71,selected
+381,Non-binary,50,5,Bachelors,East,Tier 1,125,Indeed,67,not_selected
+382,Non-binary,47,9,Bachelors,North,Tier 2,68,Indeed,99,not_selected
+383,Prefer not to say,23,20,PhD,Central,Tier 2,376,LinkedIn,191,selected
+384,Female,49,1,PhD,West,Tier 1,947,Glassdoor,59,selected
+385,Non-binary,25,29,PhD,Central,Tier 1,595,Indeed,125,selected
+386,Prefer not to say,32,7,Bachelors,West,Tier 3,651,Glassdoor,107,selected
+387,Female,37,2,Masters,East,Tier 1,180,LinkedIn,87,selected
+388,Male,29,8,High School,North,Tier 1,89,Glassdoor,139,selected
+389,Non-binary,24,17,Masters,West,Tier 3,175,LinkedIn,146,selected
+390,Prefer not to say,44,2,PhD,East,Tier 3,988,Employee Referral,89,selected
+391,Female,29,18,Diploma,West,Tier 3,653,Glassdoor,127,selected
+392,Male,29,7,PhD,South,Tier 3,487,LinkedIn,163,selected
+393,Prefer not to say,37,26,PhD,West,Tier 3,115,Indeed,95,selected
+394,Prefer not to say,53,17,Diploma,North,Tier 1,736,Employee Referral,188,selected
+395,Non-binary,40,29,Diploma,South,Tier 1,879,Employee Referral,51,selected
+396,Female,39,11,Diploma,West,Tier 3,820,LinkedIn,116,selected
+397,Female,40,30,PhD,East,Tier 1,575,Employee Referral,200,not_selected
+398,Male,25,0,Bachelors,South,Tier 1,175,Indeed,40,not_selected
+399,Prefer not to say,41,23,PhD,East,Tier 3,377,LinkedIn,134,selected
+400,Prefer not to say,26,12,Bachelors,South,Tier 1,675,Indeed,82,selected
+401,Male,53,29,Bachelors,West,Tier 3,7,Campus Placement,200,selected
+402,Male,33,23,High School,Central,Tier 1,103,Indeed,156,selected
+403,Prefer not to say,50,29,Bachelors,Central,Tier 1,882,Indeed,189,selected
+404,Female,41,12,Bachelors,North,Tier 3,536,Campus Placement,141,selected
+405,Female,23,3,Bachelors,Central,Tier 3,410,Campus Placement,97,not_selected
+406,Female,41,2,PhD,Central,Tier 2,325,Glassdoor,171,selected
+407,Male,48,9,Diploma,East,Tier 2,768,Indeed,55,selected
+408,Non-binary,36,16,Diploma,South,Tier 2,208,Indeed,56,selected
+409,Male,25,27,Masters,Central,Tier 2,100,Indeed,54,selected
+410,Prefer not to say,32,7,PhD,South,Tier 2,459,LinkedIn,163,selected
+411,Female,43,0,PhD,East,Tier 1,918,Employee Referral,71,selected
+412,Non-binary,52,15,Masters,Central,Tier 1,628,Employee Referral,97,selected
+413,Male,43,22,High School,West,Tier 3,241,Employee Referral,171,not_selected
+414,Male,46,23,Bachelors,Central,Tier 3,723,Campus Placement,172,selected
+415,Non-binary,45,2,Bachelors,West,Tier 1,17,Employee Referral,148,selected
+416,Prefer not to say,37,26,High School,West,Tier 1,228,Employee Referral,155,selected
+417,Prefer not to say,49,2,PhD,North,Tier 1,33,Glassdoor,100,not_selected
+418,Non-binary,34,28,Masters,North,Tier 3,772,Campus Placement,59,selected
+419,Prefer not to say,50,11,High School,North,Tier 2,926,Campus Placement,114,selected
+420,Female,49,29,Diploma,South,Tier 3,300,LinkedIn,115,selected
+421,Non-binary,31,30,Diploma,East,Tier 1,760,Indeed,65,selected
+422,Female,49,30,PhD,West,Tier 2,179,Campus Placement,91,not_selected
+423,Prefer not to say,53,11,Diploma,West,Tier 1,671,Glassdoor,186,selected
+424,Male,54,22,PhD,East,Tier 2,250,LinkedIn,86,selected
+425,Male,32,30,Bachelors,Central,Tier 2,596,Glassdoor,56,selected
+426,Female,30,20,PhD,Central,Tier 3,783,Glassdoor,89,selected
+427,Non-binary,47,8,Diploma,North,Tier 3,101,Indeed,180,selected
+428,Male,30,26,PhD,North,Tier 1,313,Glassdoor,103,selected
+429,Non-binary,50,9,Masters,East,Tier 1,521,Employee Referral,125,selected
+430,Non-binary,43,9,High School,Central,Tier 1,151,Employee Referral,186,selected
+431,Female,47,19,PhD,Central,Tier 2,168,Indeed,89,selected
+432,Non-binary,30,5,PhD,Central,Tier 3,213,Indeed,74,selected
+433,Non-binary,40,14,Diploma,North,Tier 3,298,Campus Placement,99,selected
+434,Female,34,11,Masters,North,Tier 3,734,Indeed,192,selected
+435,Female,36,17,Diploma,West,Tier 2,536,Employee Referral,101,selected
+436,Non-binary,52,18,High School,South,Tier 2,523,Campus Placement,80,selected
+437,Male,53,18,Diploma,East,Tier 1,839,Campus Placement,154,selected
+438,Male,37,30,High School,West,Tier 1,954,Glassdoor,68,selected
+439,Female,42,3,PhD,North,Tier 3,968,LinkedIn,195,selected
+440,Non-binary,38,2,Masters,North,Tier 1,216,Indeed,199,not_selected
+441,Prefer not to say,24,16,Diploma,North,Tier 3,578,Indeed,48,selected
+442,Non-binary,34,23,High School,Central,Tier 2,33,LinkedIn,182,selected
+443,Prefer not to say,55,5,Bachelors,Central,Tier 3,704,LinkedIn,150,not_selected
+444,Non-binary,29,14,Bachelors,North,Tier 2,587,Employee Referral,44,selected
+445,Non-binary,53,5,High School,Central,Tier 1,962,Employee Referral,62,selected
+446,Prefer not to say,45,19,Diploma,South,Tier 2,370,Glassdoor,187,not_selected
+447,Female,28,10,Masters,South,Tier 1,156,LinkedIn,122,selected
+448,Female,48,28,High School,Central,Tier 3,253,Employee Referral,150,selected
+449,Non-binary,39,24,Bachelors,West,Tier 2,411,Campus Placement,140,selected
+450,Female,47,15,PhD,Central,Tier 3,278,Campus Placement,178,selected
+451,Prefer not to say,41,7,Diploma,East,Tier 2,838,Glassdoor,77,selected
+452,Male,55,24,High School,North,Tier 1,444,Indeed,52,selected
+453,Female,35,6,Diploma,West,Tier 1,297,Indeed,176,selected
+454,Male,36,22,Diploma,South,Tier 1,301,Employee Referral,98,not_selected
+455,Male,24,27,Masters,Central,Tier 3,132,Glassdoor,172,selected
+456,Male,31,8,Diploma,South,Tier 1,349,Employee Referral,104,selected
+457,Prefer not to say,26,19,PhD,Central,Tier 2,793,Campus Placement,99,selected
+458,Male,35,19,Masters,Central,Tier 2,758,Indeed,150,selected
+459,Female,50,2,PhD,North,Tier 2,429,Campus Placement,152,selected
+460,Male,35,9,Diploma,West,Tier 1,756,LinkedIn,162,selected
+461,Female,35,12,PhD,East,Tier 2,365,Glassdoor,64,selected
+462,Male,25,2,PhD,East,Tier 1,249,Campus Placement,79,not_selected
+463,Female,22,8,PhD,South,Tier 1,204,Campus Placement,74,selected
+464,Prefer not to say,37,23,Masters,South,Tier 1,494,Campus Placement,51,selected
+465,Female,23,16,High School,West,Tier 3,108,LinkedIn,164,selected
+466,Non-binary,42,2,Bachelors,East,Tier 1,370,LinkedIn,124,selected
+467,Male,29,2,Diploma,Central,Tier 2,849,Glassdoor,121,not_selected
+468,Female,46,29,PhD,South,Tier 1,843,Glassdoor,152,selected
+469,Non-binary,23,3,Masters,South,Tier 2,989,Employee Referral,52,selected
+470,Female,32,5,PhD,Central,Tier 2,558,Campus Placement,193,not_selected
+471,Female,55,25,PhD,South,Tier 1,725,Indeed,94,selected
+472,Prefer not to say,46,18,PhD,North,Tier 3,258,Campus Placement,186,selected
+473,Male,32,11,Masters,Central,Tier 1,157,Employee Referral,117,selected
+474,Female,44,30,Masters,Central,Tier 3,931,Indeed,185,selected
+475,Prefer not to say,25,2,PhD,East,Tier 3,799,Campus Placement,61,not_selected
+476,Female,23,30,PhD,South,Tier 2,153,Campus Placement,85,selected
+477,Female,50,20,PhD,North,Tier 3,998,Employee Referral,67,selected
+478,Female,48,20,Diploma,South,Tier 3,782,Employee Referral,113,selected
+479,Prefer not to say,51,4,Masters,East,Tier 3,172,Indeed,120,not_selected
+480,Male,55,0,Masters,South,Tier 1,305,Glassdoor,179,not_selected
+481,Female,54,5,Diploma,South,Tier 1,714,Campus Placement,47,selected
+482,Female,38,25,PhD,Central,Tier 3,715,Employee Referral,77,selected
+483,Female,29,22,High School,South,Tier 1,901,Indeed,60,selected
+484,Prefer not to say,35,25,Bachelors,West,Tier 1,824,LinkedIn,92,not_selected
+485,Male,42,9,Diploma,West,Tier 3,878,Employee Referral,93,not_selected
+486,Female,22,15,High School,South,Tier 3,57,Indeed,120,selected
+487,Male,22,1,Bachelors,North,Tier 2,220,Employee Referral,123,not_selected
+488,Non-binary,54,19,Diploma,East,Tier 2,247,Glassdoor,103,selected
+489,Female,48,28,Diploma,North,Tier 2,137,Indeed,160,selected
+490,Female,35,0,Bachelors,East,Tier 1,233,Indeed,189,not_selected
+491,Prefer not to say,32,10,Diploma,North,Tier 3,985,Campus Placement,119,selected
+492,Non-binary,23,27,Diploma,South,Tier 3,933,LinkedIn,132,selected
+493,Female,31,23,High School,North,Tier 2,520,Indeed,161,not_selected
+494,Non-binary,34,27,Diploma,Central,Tier 2,713,Glassdoor,102,not_selected
+495,Prefer not to say,54,17,Masters,East,Tier 1,794,Campus Placement,52,selected
+496,Male,41,3,PhD,North,Tier 1,134,Glassdoor,172,selected
+497,Female,36,20,PhD,North,Tier 2,907,Indeed,186,selected
+498,Prefer not to say,25,12,High School,East,Tier 2,965,Glassdoor,95,not_selected
+499,Male,53,0,Bachelors,East,Tier 3,185,Employee Referral,198,not_selected
+500,Male,25,1,High School,West,Tier 1,736,Campus Placement,57,selected
